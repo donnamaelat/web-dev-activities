@@ -316,6 +316,10 @@
           var name = weapon.displayName;
           var image = weapon.displayIcon;
           var category = weapon.category.split("::")[1];
+          var viewLink = new URL("view.html?id=" + id, location.href).href;
+          var qr =
+            "https://api.qrserver.com/v1/create-qr-code/?size=150x150&color=0f1923&bgcolor=ffffff&margin=10&data=" +
+            encodeURIComponent(viewLink);
 
           var bgNumber = (i % 6) + 1;
           var damage = "-";
@@ -375,6 +379,13 @@
             fireRate +
             `</div>
                 </div>
+              </div>
+              <div class="valo-card-qr">
+                <img src="` +
+            qr +
+            `" alt="QR code for ` +
+            name +
+            `">
               </div>
               <div class="valo-card-view">&raquo; View details</div>
             </a>

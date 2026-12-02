@@ -1,13 +1,13 @@
 body {
   background: #0a0a0d;
-  font-family: 'Rajdhani', sans-serif;
+  font-family: "Rajdhani", sans-serif;
 }
 
 .valo-nav {
   background-color: #0c0c10;
   background-size: cover;
   background-position: center;
-  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   min-height: 75px;
   padding: 0;
 }
@@ -40,18 +40,18 @@ body {
 .valo-nav .nav-link.active {
   color: #fff;
   border-bottom-color: #ff3347;
-  background: linear-gradient(to top, rgba(255, 51, 71, .25), transparent);
+  background: linear-gradient(to top, rgba(255, 51, 71, 0.25), transparent);
   box-shadow: 0 6px 14px -8px #ff3347;
 }
 
 .valo-search {
-  background: rgba(255, 255, 255, .03);
-  border: 1px solid rgba(255, 255, 255, .15);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 6px;
   padding: 0 12px;
   width: 320px;
   max-width: 100%;
-  transition: border-color .2s;
+  transition: border-color 0.2s;
 }
 
 .valo-search:focus-within {
@@ -87,7 +87,7 @@ body {
   flex-direction: column;
   justify-content: space-between;
   background: #0c0c10;
-  border: 1px solid rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 4px;
   padding: 12px 0 28px;
 }
@@ -98,23 +98,25 @@ body {
   color: #c9c9d1;
   text-decoration: none;
   font-weight: 600;
-  font-size: .9rem;
+  font-size: 0.9rem;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   padding: 18px 24px;
   border-left: 3px solid transparent;
-  transition: background .2s, color .2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
 
 .side-link:hover {
   color: #fff;
-  background: rgba(255, 255, 255, .04);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 .side-link.active {
   color: #fff;
   border-left-color: #ff3347;
-  background: linear-gradient(to right, rgba(255, 51, 71, .3), transparent);
+  background: linear-gradient(to right, rgba(255, 51, 71, 0.3), transparent);
 }
 
 .valo-side-bottom {
@@ -130,7 +132,7 @@ body {
 
 .valo-tagline {
   color: #ff4655;
-  font-size: .8rem;
+  font-size: 0.8rem;
   letter-spacing: 6px;
   line-height: 1.6;
 }
@@ -146,8 +148,8 @@ body {
 }
 
 img.side-icon {
-  opacity: .55;
-  transition: opacity .2s;
+  opacity: 0.55;
+  transition: opacity 0.2s;
 }
 
 .side-link:hover img.side-icon,
@@ -174,11 +176,11 @@ img.side-icon {
   background-color: #0c0c10;
   background-size: cover;
   background-position: 80% center;
-  border: 1px solid rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 4px;
   color: #fff;
   text-decoration: none;
-  transition: border-color .2s;
+  transition: border-color 0.2s;
 }
 
 .valo-card:hover {
@@ -191,7 +193,7 @@ img.side-icon {
   justify-content: space-between;
   align-items: center;
   color: #c9c9d1;
-  font-size: .85rem;
+  font-size: 0.85rem;
   letter-spacing: 2px;
 }
 
@@ -253,7 +255,13 @@ img.side-icon {
   left: 0;
   right: 0;
   height: 3px;
-    background: linear-gradient(to right, transparent, rgba(154, 154, 163, .45) 20%, rgba(154, 154, 163, .45) 80%, transparent);
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(154, 154, 163, 0.45) 20%,
+    rgba(154, 154, 163, 0.45) 80%,
+    transparent
+  );
 }
 
 .valo-card-stats > div {
@@ -269,12 +277,17 @@ img.side-icon {
   bottom: 0;
   left: 0;
   width: 1px;
-  background: linear-gradient(to bottom, transparent, rgba(255, 51, 71, .4), transparent);
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255, 51, 71, 0.4),
+    transparent
+  );
 }
 
 .stat-label {
   color: #9a9aa3;
-  font-size: .75rem;
+  font-size: 0.75rem;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -288,7 +301,7 @@ img.side-icon {
 .valo-card-view {
   margin-top: 16px;
   color: #ff4655;
-  font-size: .9rem;
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -296,7 +309,7 @@ img.side-icon {
 
 .pagination .page-link {
   background: #0c0c10;
-  border: 1px solid rgba(255, 255, 255, .15);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   color: #c9c9d1;
   cursor: pointer;
   padding: 8px 22px;
@@ -306,7 +319,7 @@ img.side-icon {
 }
 
 .pagination .page-link:hover {
-  background: rgba(255, 51, 71, .15);
+  background: rgba(255, 51, 71, 0.15);
   border-color: #ff3347;
   color: #fff;
 }
@@ -330,7 +343,7 @@ img.side-icon {
   min-width: 110px;
   padding: 10px 24px;
   background: #0c0c10;
-  border: 1px solid rgba(255, 255, 255, .15);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 4px;
   color: #c9c9d1;
   font-weight: 600;
@@ -338,11 +351,14 @@ img.side-icon {
   text-align: center;
   text-transform: uppercase;
   cursor: pointer;
-  transition: border-color .2s, background .2s, color .2s;
+  transition:
+    border-color 0.2s,
+    background 0.2s,
+    color 0.2s;
 }
 
 .pagination .page-item .page-link:hover {
-  background: rgba(255, 51, 71, .15);
+  background: rgba(255, 51, 71, 0.15);
   border-color: #ff3347;
   color: #fff;
 }
@@ -376,7 +392,7 @@ img.side-icon {
   bottom: 0;
   z-index: -1;
   background:
-    linear-gradient(rgba(10, 10, 13, .55), rgba(10, 10, 13, .92)),
+    linear-gradient(rgba(10, 10, 13, 0.55), rgba(10, 10, 13, 0.92)),
     var(--view-bg, none) center / cover no-repeat,
     #0a0a0d;
 }
@@ -388,18 +404,21 @@ img.side-icon {
   display: inline-block;
   padding: 10px 24px;
   background: #0c0c10;
-  border: 1px solid rgba(255, 255, 255, .15);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 4px;
   color: #c9c9d1;
   text-decoration: none;
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
-  transition: border-color .2s, background .2s, color .2s;
+  transition:
+    border-color 0.2s,
+    background 0.2s,
+    color 0.2s;
 }
 
 .view-back:hover {
-  background: rgba(255, 51, 71, .15);
+  background: rgba(255, 51, 71, 0.15);
   border-color: #ff3347;
   color: #fff;
 }
@@ -442,7 +461,7 @@ img.side-icon {
   flex-shrink: 0;
   border: 2px solid #9a9aa3;
   border-radius: 50%;
-  background: url('images/valo icon.png') center / 55% no-repeat;
+  background: url("images/valo icon.png") center / 55% no-repeat;
 }
 
 .view-weapon {
@@ -454,8 +473,8 @@ img.side-icon {
 .view-panel {
   position: relative;
   height: 100%;
-  background: rgba(12, 12, 16, .92);
-  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(12, 12, 16, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 4px;
 }
 
@@ -475,7 +494,7 @@ img.side-icon {
   align-items: center;
   gap: 12px;
   padding: 16px 20px 16px 44px;
-  border-bottom: 1px solid rgba(255, 255, 255, .1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -498,9 +517,9 @@ svg.title-icon {
   display: flex;
   align-items: center;
   padding: 8px 20px;
-  border-bottom: 1px solid rgba(255, 255, 255, .06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   color: #9a9aa3;
-  font-size: .95rem;
+  font-size: 0.95rem;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
@@ -523,7 +542,7 @@ svg.title-icon {
 
 .row-value {
   color: #c9c9d1;
-  font-size: .9rem;
+  font-size: 0.9rem;
   font-weight: 500;
 }
 
@@ -548,26 +567,25 @@ svg.title-icon {
 
 .valo-table th {
   padding: 14px;
-  border-color: rgba(255, 255, 255, .1);
+  border-color: rgba(255, 255, 255, 0.1);
   color: #ff4655;
-  font-size: .85rem;
+  font-size: 0.85rem;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
 .valo-table td {
   padding: 14px;
-  border-color: rgba(255, 255, 255, .1);
+  border-color: rgba(255, 255, 255, 0.1);
 }
-
 
 .valo-table th + th,
 .valo-table td + td {
-  border-left: 1px solid rgba(255, 255, 255, .1);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .valo-table tbody tr:hover td {
-  background: rgba(255, 51, 71, .08);
+  background: rgba(255, 51, 71, 0.08);
 }
 
 /* skins */
@@ -583,7 +601,7 @@ svg.title-icon {
 
 .skin-count {
   color: #9a9aa3;
-  font-size: .85rem;
+  font-size: 0.85rem;
   font-weight: 600;
 }
 
@@ -601,27 +619,29 @@ svg.title-icon {
 }
 
 .skin-grid::-webkit-scrollbar-thumb {
-  background: rgba(255, 51, 71, .5);
+  background: rgba(255, 51, 71, 0.5);
   border-radius: 4px;
 }
 
 .skin-card {
-  background: rgba(255, 255, 255, .03);
-  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 4px;
   padding: 12px;
   cursor: pointer;
-  transition: border-color .2s, background .2s;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
 }
 
 .skin-card:hover {
   border-color: #ff3347;
-  background: rgba(255, 51, 71, .1);
+  background: rgba(255, 51, 71, 0.1);
 }
 
 .skin-card.active {
   border-color: #ff3347;
-  background: linear-gradient(to top, rgba(255, 51, 71, .3), transparent);
+  background: linear-gradient(to top, rgba(255, 51, 71, 0.3), transparent);
   box-shadow: 0 6px 14px -8px #ff3347;
 }
 
@@ -641,7 +661,7 @@ svg.title-icon {
 .skin-card-name {
   margin-top: 8px;
   color: #c9c9d1;
-  font-size: .85rem;
+  font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 1px;
   text-align: center;
@@ -657,7 +677,7 @@ svg.title-icon {
 .view-footer {
   padding: 30px 0 50px;
   color: #ff4655;
-  font-size: .9rem;
+  font-size: 0.9rem;
   letter-spacing: 12px;
   text-align: right;
   text-transform: uppercase;
@@ -702,13 +722,11 @@ svg.title-icon {
   margin-left: auto;
 }
 
-
-
 .pagination .page-item.disabled .page-link {
-  opacity: .35;
+  opacity: 0.35;
   cursor: not-allowed;
   pointer-events: none;
-  border-color: rgba(255, 255, 255, .15);
+  border-color: rgba(255, 255, 255, 0.15);
   background: #0c0c10;
   color: #7d7d86;
 }
@@ -726,7 +744,9 @@ svg.title-icon {
 /* loading screen (view.html) */
 
 .valo-loading {
-  transition: opacity .35s ease, visibility .35s ease;
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
 }
 
 .valo-loading.is-hidden {
@@ -750,7 +770,7 @@ svg.title-icon {
 .valo-loading-text {
   margin-top: 18px;
   color: #ff4655;
-  font-size: .9rem;
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 6px;
   text-transform: uppercase;
@@ -781,4 +801,31 @@ svg.title-icon {
 .valo-loading.has-error .spinner-border,
 .valo-loading.has-error .valo-loading-text {
   display: none;
+}
+
+.valo-card-qr {
+  text-align: center;
+  margin: 12px 0;
+}
+
+.valo-card-qr img {
+  width: 110px;
+  height: 110px;
+  border-radius: 6px;
+}
+
+.view-qr {
+  margin-top: 16px;
+}
+
+.view-qr img {
+  width: 130px;
+  height: 130px;
+  border-radius: 6px;
+}
+
+.view-qr-label {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
 }

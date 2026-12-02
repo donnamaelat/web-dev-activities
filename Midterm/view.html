@@ -260,8 +260,6 @@
           elName.innerHTML = weapon.displayName;
           elCategory.innerHTML = category;
           showSkins(weapon.skins, weapon.displayIcon, weapon.displayName);
-
-          // keep the loading screen up until the main image and background are ready
           await Promise.all([
             waitForImage(skinImages[0]),
             waitForImage("images/bg" + bgNumber + ".png"),

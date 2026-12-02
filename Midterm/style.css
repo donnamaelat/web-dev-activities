@@ -803,17 +803,6 @@ svg.title-icon {
   display: none;
 }
 
-.valo-card-qr {
-  text-align: center;
-  margin: 12px 0;
-}
-
-.valo-card-qr img {
-  width: 110px;
-  height: 110px;
-  border-radius: 6px;
-}
-
 .view-qr {
   margin-top: 16px;
 }
@@ -828,4 +817,22 @@ svg.title-icon {
   margin-top: 6px;
   font-size: 0.85rem;
   color: rgba(255, 255, 255, 0.7);
+}
+
+.valo-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.valo-card-bottom .valo-card-view {
+  margin: 0;
+}
+
+.valo-card-qr img {
+  width: 70px;
+  height: 70px;
+  border-radius: 4px;
+  display: block;
 }

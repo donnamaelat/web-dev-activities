@@ -79,10 +79,6 @@
           <img class="view-logo" src="images/valo icon.png" alt="Valorant" />
           <div class="view-category" id="category"></div>
           <div class="view-name" id="name"></div>
-          <div class="view-qr">
-            <img src="" id="qr" alt="QR code" />
-            <div class="view-qr-label">Scan to open on your phone</div>
-          </div>
           <div class="view-cost" id="cost"></div>
         </div>
         <div class="col-12 col-lg-8 text-center">
@@ -263,9 +259,6 @@
 
           elName.innerHTML = weapon.displayName;
           elCategory.innerHTML = category;
-          document.getElementById("qr").src =
-            "https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=0f1923&bgcolor=ffffff&margin=10&data=" +
-            encodeURIComponent(location.href);
           showSkins(weapon.skins, weapon.displayIcon, weapon.displayName);
 
           // keep the loading screen up until the main image and background are ready
